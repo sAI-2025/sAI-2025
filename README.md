@@ -55,48 +55,45 @@ Data → Processing → ML/DL → Retrieval/LLM → Evaluation → API → Deplo
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### Programming Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,javascript,sql,html,css,bash&theme=dark&perline=7" alt="Programming Languages" />
+**Languages & Core**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,bash&perline=6" />
 </p>
 
-### AI, ML & Deep Learning
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,keras,sklearn,opencv&theme=dark&perline=5" alt="ML Frameworks" />
-  <img src="https://img.shields.io/badge/Transformers-BERT%20%7C%20GPT%20%7C%20Qwen-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Transformers" />
-  <img src="https://img.shields.io/badge/YOLO-Object%20Detection-0F766E?style=for-the-badge" alt="YOLO" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangSmith" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/ChromaDB-2563EB?style=for-the-badge" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/FAISS-0F766E?style=for-the-badge" alt="FAISS" />
+**AI / ML / Deep Learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=6" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ChromaDB-3E63DD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
 </p>
 
-### LLM Frameworks & APIs
-<p align="center">
-  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/Claude%20API-DA7756?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API" />
-  <img src="https://img.shields.io/badge/Groq%20API-1C3C3C?style=for-the-badge" alt="Groq API" />
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
-  <img src="https://img.shields.io/badge/MCPs-1C3C3C?style=for-the-badge" alt="MCPs" />
+**Data, Backend & APIs**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,django,fastapi,mysql,postgres,mongodb,sqlite,redis&perline=8" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </p>
 
-### Data Processing & Backend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib,fastapi,flask,django,postgres,mysql,mongodb,redis&theme=dark&perline=10" alt="Data & Backend" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-</p>
+**DevOps, Cloud & Tools**
 
-### Cloud & Developer Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,githubactions,linux,vscode,postman,jupyter&theme=dark&perline=9" alt="Cloud & Dev Tools" />
-  <img src="https://img.shields.io/badge/AWS%20SageMaker-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS SageMaker" />
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Claude%20Code-1C3C3C?style=for-the-badge" alt="Claude Code" />
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,githubactions,linux,vscode,postman&perline=8" />
 </p>
 
 ---
