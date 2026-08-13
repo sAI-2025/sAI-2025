@@ -1,218 +1,215 @@
-<!-- ============================================================
-     BEFORE PUBLISHING — replace these placeholders:
-     1. YOUR_GITHUB_USERNAME   → appears 6 times (views counter, stats,
-        streak, top-langs, trophy, activity graph)
-     2. ADD-YOUR-LINKEDIN / ADD-YOUR-PORTFOLIO-URL / ADD-YOUR-MEDIUM-URL
-        → in the Connect section
-     3. ADD-YOUR-RESUME-URL    → in the Connect section
-     4. Phone number in the footer — remove the line if you'd rather
-        not publish it
-     ============================================================ -->
+<!--
+PROFILE README SETUP
+1. Create a PUBLIC repository named exactly: sAI-2025
+2. This README will automatically appear on your GitHub profile
+3. All links and information have been customized for you
+-->
 
-<!-- Animated wave header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Sai%20Krishna%20Chowdary%20Chundru&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%E2%80%A2%20GenAI%20%26%20LLM%20Engineering%20%E2%80%A2%20RAG%20%E2%80%A2%20Deep%20Learning&descAlignY=53&descSize=16"/>
-
-<!-- Typing animation -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=AI%2FML+Engineer+%7C+GenAI+%7C+LLM+Engineering;Building+Production-Grade+RAG+%26+Agentic+Systems;Deep+Learning+%E2%80%A2+Computer+Vision+%E2%80%A2+Biomedical+NLP;Data+%E2%86%92+Model+%E2%86%92+Retrieval+%E2%86%92+Evaluation+%E2%86%92+Deploy" alt="Typing SVG"/>
-  </a>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=Sai%20Krishna%20Chowdary%20Chundru&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20GenAI%20%C2%B7%20RAG%20%C2%B7%20Deep%20Learning%20%C2%B7%20Medical%20Imaging&descSize=18&descAlignY=60&animation=fadeIn&color=0:0B1220,50:123B5D,100:16A6B6" alt="Sai Krishna Chowdary Chundru — AI/ML Engineer" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20Work-AI%2FML%20%C2%B7%20GenAI%20%C2%B7%20LLM%20Engineer-2C5364?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/%F0%9F%8F%86%20%E2%82%B97.5L%20Grant-IIT%20Madras%20Road%20Safety%20Hackathon-FFB800?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/📍-Hyderabad%2C%20India-36BCF7?style=for-the-badge"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=750&lines=Building+production-ready+AI+systems+from+data+to+deployment;RAG+%C2%B7+LLM+Applications+%C2%B7+Computer+Vision+%C2%B7+Medical+Imaging;Deep+Learning+Research+%C2%B7+Healthcare+AI+%C2%B7+Agentic+Systems;Build+%E2%86%92+Measure+%E2%86%92+Ground+%E2%86%92+Explain+%E2%86%92+Deploy" alt="Animated professional introduction" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views"/>
+  <a href="https://www.linkedin.com/in/sai-krishna-chowdary-chundru"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/sAI-2025"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://sai2027-book-analysis-agent.hf.space/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://drive.google.com/file/d/1-op_tSsEOOoSk28Oxp2_nQlmuc1NgTV7/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-2563EB?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://medium.com/@sai2025"><img src="https://img.shields.io/badge/Medium-Read-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <img src="https://komarev.com/ghpvc/?username=sAI-2025&label=Profile+Views&color=0F766E&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
 
-## 🧭 About Me
+## 👨‍💻 About Me
 
-AI/ML Engineer focused on building practical, production-grade intelligent systems across the complete AI lifecycle — from data preprocessing and feature engineering to model development, retrieval systems, LLM orchestration, evaluation, APIs, and cloud deployment.
+I'm an **AI/ML Engineer** based in **Hyderabad, India**, specializing in building production-ready intelligent systems. My work spans **retrieval-augmented generation (RAG)**, **computer vision**, **medical imaging**, and **end-to-end ML pipelines**—from data processing to deployment.
 
-- 🔭 Building **RAG systems, agentic pipelines, computer vision, and biomedical NLP** applications
-- 🏆 **₹7.5 Lakh grant winner** — IIT Madras Road Safety Hackathon (COERS · HL Mando)
-- 🎓 B.Tech ECE, RGUKT Nuzvid — **CGPA 8.55/10**
-- 💼 Open to **AI/ML Engineering · GenAI · LLM Engineering** opportunities
-- 🤝 Always happy to talk retrieval systems, evaluation, or agentic architecture
+- 🔬 **Deep Learning Research**: Medical imaging, OCT retinal disease classification, liver segmentation
+- 🤖 **GenAI & LLMs**: RAG applications, agentic systems, prompt engineering, fine-tuning (LoRA, full)
+- 🏥 **Healthcare AI**: Diagnostic models, biomedical NLP, AI-driven healthcare solutions
+- 📊 **ML Engineering**: Data pipelines, model evaluation, API development, cloud deployment
 
-<p align="center">
-  <code>Data → Processing → ML/DL → Retrieval/LLM → Evaluation → API → Deployment</code>
-</p>
+```text
+Data → Processing → ML/DL → Retrieval/LLM → Evaluation → API → Deployment
+```
+
+---
+
+## 🎓 Education
+
+| Degree | Institution | Year | CGPA |
+|--------|-------------|------|------|
+| **B.Tech, Electronics & Communication Engineering** | Rajiv Gandhi University of Knowledge Technologies, IIIT Nuzvid Campus | 2021–2025 | **8.55/10** |
+
+---
+
+## 🏆 Achievements
+
+- **IIT Madras Road Safety Hackathon Winner** — ₹7.5 lakh grant for an AI-driven bike-safety enhancement system that identifies rash driving and potential falls, then alerts through a phone. [Read the coverage](https://timesofindia.indiatimes.com/city/chennai/bike-safety-enhancement-system-wins-iit-madras-road-safety-hackathon-2023/articleshow/106217349.cms)
+- **OCT Retinal Disease Classification** — Achieved **98.4% accuracy** using MLP Mixture Model for retinal disease classification
+- **Liver Segmentation with U-Net** — Achieved **97.6% IoU** and **9.4% Dice Coefficient** using custom U-Net architectures
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=c,py&perline=6"/>
-</p>
-
-### AI / ML / Deep Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=6"/>
-</p>
-<p>
-  <i>Also: Transformers (BERT, GPT, Qwen) • Prompt Engineering • RAG • Fine-tuning (Full & LoRA) • Instruction Tuning • LLM Evaluation & Benchmarking</i>
-</p>
-
-### GenAI · LLM Frameworks & APIs
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge&logo=groq&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
-</p>
-
-### Backend & APIs
-<p>
-  <img src="https://skillicons.dev/icons?i=flask,django,fastapi&perline=6"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white"/>
-</p>
-
-### Data Processing & Retrieval
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis&perline=6"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/ChromaDB-3E63DD?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NoSQL-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</p>
-<p>
-  <i>Also: Re-ranking Strategies • Structured & Unstructured Data Processing</i>
-</p>
-
-### Frontend
-<p>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-</p>
-
-### Developer Tools & Cloud
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,linux,vscode,postman&perline=8"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenAI%20Codex-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-</p>
-
----
-
-## 🔎 Featured Project
-
-### Semantic Search FAQ Bot — Financial Services
-`RAG` `Agentic AI` `ChromaDB` `Groq` `LangChain` `Qwen3`
-
-Retrieval-powered financial-services FAQ system combining semantic search, persistent vector storage, contextual LLM generation, conversational memory, and citation-backed responses.
-
-- 📚 **1,497 FAQs** across **7 categories**, scraped and deduplicated automatically
-- 🧠 **MiniLM-L6-v2** embeddings with persistent **ChromaDB** vector store
-- 🤖 **Qwen3 + LangChain** generation with citation-backed answers
-- 🏷️ Smart category tagging and recursive web scraping pipeline
-
+### Programming Languages
 <p align="center">
-  <code>Web Sources → Scraping → FAQ Extraction → Dedup → Categorization → Embeddings → ChromaDB → Retrieval → Qwen3 → Cited Answer</code>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,javascript,sql,html,css,bash&theme=dark&perline=7" alt="Programming Languages" />
 </p>
 
----
+### AI, ML & Deep Learning
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,keras,sklearn,opencv&theme=dark&perline=5" alt="ML Frameworks" />
+  <img src="https://img.shields.io/badge/Transformers-BERT%20%7C%20GPT%20%7C%20Qwen-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Transformers" />
+  <img src="https://img.shields.io/badge/YOLO-Object%20Detection-0F766E?style=for-the-badge" alt="YOLO" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangSmith" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/ChromaDB-2563EB?style=for-the-badge" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/FAISS-0F766E?style=for-the-badge" alt="FAISS" />
+</p>
 
-## 📂 More Projects
+### LLM Frameworks & APIs
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Claude%20API-DA7756?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API" />
+  <img src="https://img.shields.io/badge/Groq%20API-1C3C3C?style=for-the-badge" alt="Groq API" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
+  <img src="https://img.shields.io/badge/MCPs-1C3C3C?style=for-the-badge" alt="MCPs" />
+</p>
 
-| Project | Stack | Key Result |
-|---|---|---|
-| 🌽 Hyperspectral Fungal Contamination Prediction | Autoencoder · 1D CNN · XGBoost | **R² = 0.91** (vs 0.78 XGBoost baseline) on 449-band imaging data |
-| 🖼️ Image Similarity Search | ResNet · PCA · KNN | 2048-D → 150-D compression with fast retrieval |
-| 🧬 Biomedical NER & Medical Summarization | BioBERT · Gemma · NLTK | Disease/gene extraction + zero-shot summarization |
-| 👗 Myntra Fashion Recommendation | YOLOv5 · ResNet101 · KNN | Visual similarity-based fashion recommendations |
-| 💬 Quora Question Pair Similarity | Word2Vec · TF-IDF · LR/RF | Semantic duplicate-question detection |
+### Data Processing & Backend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib,fastapi,flask,django,postgres,mysql,mongodb,redis&theme=dark&perline=10" alt="Data & Backend" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
+
+### Cloud & Developer Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,githubactions,linux,vscode,postman,jupyter&theme=dark&perline=9" alt="Cloud & Dev Tools" />
+  <img src="https://img.shields.io/badge/AWS%20SageMaker-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS SageMaker" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Claude%20Code-1C3C3C?style=for-the-badge" alt="Claude Code" />
+</p>
 
 ---
 
 ## 💼 Experience
 
-**Data Scientist — AI & ML Engineer Intern** @ SriyaAI · *Mar 2025 – Aug 2025 · Remote*
-- Architected a retrieval-augmented agent using LangChain with filtering, grounding, and multi-turn memory
-- Integrated GPT-3.5 Turbo via API workflows — **reduced average query cost by 10%**
-- Designed end-to-end ML pipelines: preprocessing, feature engineering, training, evaluation, and scikit-learn model deployment
+### **Deep Learning Researcher Intern** | AI & Machine Learning in Healthcare
+**Medical Imaging** · Remote · *April 2023 – February 2024*
 
-**AI Research Engineer Intern** @ NIT Warangal · *Apr 2024 – Jun 2024 · Warangal*
-- Built sEMG acquisition pipeline + LSTM for lower-limb abnormality detection (**67% diagnostic accuracy**)
-- Pneumonia detection with MobileNet-V3 transfer learning — **94% accuracy**, with Grad-CAM explainability
-- Dockerized Django application deployed on AWS EC2
+#### OCT Retinal Disease Classification | Data Science Intern
+- 🔬 Developed an **MLP Mixture Model** for retinal disease classification using Optical Coherence Tomography (OCT) images
+- 📈 Achieved **98.4% accuracy**, driving diagnostic precision in ophthalmology
+- ⚖️ Tackled class imbalance through **weighted loss functions**, improving generalization and robustness for real-world healthcare deployment
+- 💡 Applied advanced deep learning and computer vision methods to enhance diagnostic models
 
----
-
-## 🏅 Achievements & Education
-
-🥇 **IIT Madras Road Safety Hackathon — ₹7.5 Lakhs Grant Winner** (IIT Madras · COERS · HL Mando) for an AI-driven road-safety project.
-
-🎓 **B.Tech — Electronics & Communication Engineering**, Rajiv Gandhi University of Knowledge Technologies, Nuzvid (2021–2025) · CGPA **8.55/10**
-
-📜 Certifications: Maths for Machine Learning · Machine Learning · Deep Dive into Deep Learning (Scaler School)
+#### Liver Segmentation with U-Net | Data Science Intern
+- 🧠 Designed and optimized **U-Net** and **Half U-Net** architectures for precise liver segmentation
+- 📊 Achieved **97.6% IoU** and **9.4% Dice Coefficient**, setting new standards in medical imaging accuracy
+- ⚙️ Developed and tested **custom loss functions** to improve model performance
+- ☁️ Gained hands-on experience with **AWS**, **Docker**, and GPU-based cloud services (including **NVIDIA A100 GPUs**) to accelerate model training and deployment
 
 ---
 
-## 📊 GitHub Analytics
+## 🚀 Selected Projects
+
+### **Agentic RAG for Jupyter FAQ** — Retrieval-Augmented Q&A System
+`RAG` `LangChain` `LangGraph` `ChromaDB` `Agentic AI` `LLM`
+
+A retrieval-powered FAQ assistant built for grounded Jupyter-related answers. The pipeline processes documentation, extracts FAQs, creates persistent embeddings, retrieves relevant context, and produces source-aware answers with agentic reasoning.
+
+- Built an **agentic RAG system** with filtering, grounding, and multi-turn memory
+- Used **LangChain** and **LangGraph** for orchestrating retrieval and generation workflows
+- Implemented **category-aware retrieval** and **citation-backed answers**
+
+🔗 [Live Demo](https://sai2027-book-analysis-agent.hf.space/jupyterfaq/)
+
+---
+
+### **Portfolio + Conversational AI Agent**
+`Streamlit` `LLM` `Conversational AI` `Portfolio`
+
+An interactive portfolio website with an integrated conversational AI agent that provides information about projects, skills, and experience through natural language queries.
+
+🔗 [Live Demo](https://sai2027-book-analysis-agent.hf.space/portfolio/)
+
+---
+
+### **Other Projects**
+
+| Project | Focus | Outcome |
+|---------|-------|---------|
+| **Hyperspectral Fungal Contamination Prediction** | Autoencoder · 1D CNN · XGBoost | **R&sup2; = 0.91** on 449-band imaging data, compared with 0.78 for the XGBoost baseline |
+| **Image Similarity Search** | ResNet · PCA · KNN | Compressed **2,048-dimensional** features to **150 dimensions** for efficient retrieval |
+| **Biomedical NER & Medical Summarization** | BioBERT · Gemma · NLTK | Entity extraction for diseases/genes with **zero-shot medical summarization** |
+| **Fashion Recommendation** | YOLOv5 · ResNet101 · KNN | Visual-similarity product recommendations using deep features |
+| **Quora Question Pair Similarity** | Word2Vec · TF-IDF · Logistic Regression · Random Forest | Semantic duplicate-question classification |
+
+---
+
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top languages"/>
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&row=1&column=7" alt="trophies"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="activity graph"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sAI-2025&show_icons=true&hide_border=true&theme=transparent&title_color=22D3EE&text_color=CBD5E1&icon_color=22D3EE" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=sAI-2025&hide_border=true&background=00000000&ring=22D3EE&fire=F59E0B&currStreakLabel=CBD5E1&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub contribution streak" />
 </p>
 
-<!-- OPTIONAL: Contribution snake animation.
-     Requires one-time setup of the Platane/snk GitHub Action
-     (generates the SVG into an "output" branch). Uncomment after setup:
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sAI-2025&layout=compact&hide_border=true&theme=transparent&title_color=22D3EE&text_color=CBD5E1" alt="Most used languages" />
+</p>
+
+<!--
+OPTIONAL: Contribution-snake animation.
+Set up Platane/snk in this repository first, then remove this comment.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg">
-    <img alt="contribution snake animation" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sAI-2025/sAI-2025/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sAI-2025/sAI-2025/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated GitHub contribution grid" src="https://raw.githubusercontent.com/sAI-2025/sAI-2025/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 -->
 
 ---
 
-## 🤝 Let's Connect
+## 📝 Medium Articles
+
+I write about AI/ML, deep learning, and healthcare AI on Medium.
+
+🔗 [Read my articles](https://medium.com/@sai2025)
+
+---
+
+## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ADD-YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://ADD-YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-  <a href="https://ADD-YOUR-MEDIUM-URL"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/></a>
-  <a href="ADD-YOUR-RESUME-URL"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledocs&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/sai-krishna-chowdary-chundru"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://github.com/sAI-2025"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+  <a href="https://sai2027-book-analysis-agent.hf.space/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://drive.google.com/file/d/1-op_tSsEOOoSk28Oxp2_nQlmuc1NgTV7/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-2563EB?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://medium.com/@sai2025"><img src="https://img.shields.io/badge/Medium-Follow-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
 </p>
 
-<p align="center">📱 +91 6305579992</p>
+<p align="center">
+  <i>Building AI systems that are useful, grounded, and measurable.</i>
+</p>
 
-<p align="center"><i>Data → Model → Retrieval → Evaluation → Deploy</i></p>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0B1220,50:123B5D,100:16A6B6" alt="Footer wave" />
+</p>
 
-<!-- Animated wave footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
+---
+
+<p align="center">
+  <sub>Made with ❤️ by Sai Krishna Chowdary Chundru</sub>
+</p>
