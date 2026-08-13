@@ -112,15 +112,14 @@ Data → Processing → ML/DL → Retrieval/LLM → Evaluation → API → Deplo
 - Dockerized Django application deployed on AWS EC2
 
 
-##### **Deep Learning Researcher Intern** | AI & Machine Learning in Healthcare
-###### **Medical Imaging** · Remote · *April 2023 – February 2024*
- OCT Retinal Disease Classification | Data Science Intern
+##### **Deep Learning Researcher Intern** | AI & Machine Learning in Healthcare · Remote · *April 2023 – February 2024*
+######  OCT Retinal Disease Classification | MedicalAI 
 -  Developed an **MLP Mixture Model** for retinal disease classification using Optical Coherence Tomography (OCT) images
 -  Achieved **98.4% accuracy**, driving diagnostic precision in ophthalmology
 -  Tackled class imbalance through **weighted loss functions**, improving generalization and robustness for real-world healthcare deployment
 - Applied advanced deep learning and computer vision methods to enhance diagnostic models
 
-###### Liver Segmentation with U-Net | Data Science Intern
+###### Liver Segmentation with U-Net |  Medical Imaging
 -  Designed and optimized **U-Net** and **Half U-Net** architectures for precise liver segmentation
 -  Achieved **97.6% IoU** and **9.4% Dice Coefficient**, setting new standards in medical imaging accuracy
 -  Developed and tested **custom loss functions** to improve model performance
