@@ -112,8 +112,8 @@ Data → Processing → ML/DL → Retrieval/LLM → Evaluation → API → Deplo
 - Dockerized Django application deployed on AWS EC2
 
 
-##### **Deep Learning Researcher Intern** | AI & Machine Learning in Healthcare · Remote · *April 2023 – February 2024*
-######  OCT Retinal Disease Classification | MedicalAI 
+##### **Deep Learning Researcher Intern** @ IIIT AndhraPradesh  · *April 2023 – February 2024 · Remote*
+######  OCT Retinal Disease Classification | HealthcareAI 
 -  Developed an **MLP Mixture Model** for retinal disease classification using Optical Coherence Tomography (OCT) images
 -  Achieved **98.4% accuracy**, driving diagnostic precision in ophthalmology
 -  Tackled class imbalance through **weighted loss functions**, improving generalization and robustness for real-world healthcare deployment
@@ -127,7 +127,7 @@ Data → Processing → ML/DL → Retrieval/LLM → Evaluation → API → Deplo
 
 ---
 
-## 🚀 Selected Projects
+##     Selected Projects
 
 ### **Agentic RAG for Jupyter FAQ** — Retrieval-Augmented Q&A System
 `RAG` `LangChain` `LangGraph` `ChromaDB` `Agentic AI` `LLM`
@@ -138,7 +138,7 @@ A retrieval-powered FAQ assistant built for grounded Jupyter-related answers. Th
 - Used **LangChain** and **LangGraph** for orchestrating retrieval and generation workflows
 - Implemented **category-aware retrieval** and **citation-backed answers**
 
-🔗 [Live Demo](https://sai2027-book-analysis-agent.hf.space/jupyterfaq/)
+  [Live Demo](https://sai2027-book-analysis-agent.hf.space/jupyterfaq/)
 
 ---
 
@@ -147,7 +147,7 @@ A retrieval-powered FAQ assistant built for grounded Jupyter-related answers. Th
 
 An interactive portfolio website with an integrated conversational AI agent that provides information about projects, skills, and experience through natural language queries.
 
-🔗 [Live Demo](https://sai2027-book-analysis-agent.hf.space/portfolio/)
+  [Live Demo](https://sai2027-book-analysis-agent.hf.space/portfolio/)
 
 ---
 
