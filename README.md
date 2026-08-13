@@ -50,8 +50,6 @@ Data → Processing → ML/DL → Retrieval/LLM → Evaluation → API → Deplo
 ## 🏆 Achievements
 
 - **IIT Madras Road Safety Hackathon Winner** — ₹7.5 lakh grant for an AI-driven bike-safety enhancement system that identifies rash driving and potential falls, then alerts through a phone. [Read the coverage](https://timesofindia.indiatimes.com/city/chennai/bike-safety-enhancement-system-wins-iit-madras-road-safety-hackathon-2023/articleshow/106217349.cms)
-- **OCT Retinal Disease Classification** — Achieved **98.4% accuracy** using MLP Mixture Model for retinal disease classification
-- **Liver Segmentation with U-Net** — Achieved **97.6% IoU** and **9.4% Dice Coefficient** using custom U-Net architectures
 
 ---
 
@@ -100,20 +98,33 @@ Data → Processing → ML/DL → Retrieval/LLM → Evaluation → API → Deplo
 
 ## 💼 Experience
 
-### **Deep Learning Researcher Intern** | AI & Machine Learning in Healthcare
+
+**Data Scientist — AI & ML Engineer Intern** @ SriyaAI · *Mar 2025 – Aug 2025 · Remote*
+
+- Architected a retrieval-augmented agent using LangChain with filtering, grounding, and multi-turn memory
+- Integrated GPT-3.5 Turbo via API workflows — **reduced average query cost by 10%**
+- Designed end-to-end ML pipelines: preprocessing, feature engineering, training, evaluation, and scikit-learn model deployment
+
+**AI Research Engineer Intern** @ NIT Warangal · *Apr 2024 – Jun 2024 · Warangal*
+
+- Built sEMG acquisition pipeline + LSTM for lower-limb abnormality detection (**67% diagnostic accuracy**)
+- Pneumonia detection with MobileNet-V3 transfer learning — **94% accuracy**, with Grad-CAM explainability
+- Dockerized Django application deployed on AWS EC2
+
+
+**Deep Learning Researcher Intern** | AI & Machine Learning in Healthcare
 **Medical Imaging** · Remote · *April 2023 – February 2024*
+##### OCT Retinal Disease Classification | Data Science Intern
+-  Developed an **MLP Mixture Model** for retinal disease classification using Optical Coherence Tomography (OCT) images
+-  Achieved **98.4% accuracy**, driving diagnostic precision in ophthalmology
+-  Tackled class imbalance through **weighted loss functions**, improving generalization and robustness for real-world healthcare deployment
+- Applied advanced deep learning and computer vision methods to enhance diagnostic models
 
-#### OCT Retinal Disease Classification | Data Science Intern
-- 🔬 Developed an **MLP Mixture Model** for retinal disease classification using Optical Coherence Tomography (OCT) images
-- 📈 Achieved **98.4% accuracy**, driving diagnostic precision in ophthalmology
-- ⚖️ Tackled class imbalance through **weighted loss functions**, improving generalization and robustness for real-world healthcare deployment
-- 💡 Applied advanced deep learning and computer vision methods to enhance diagnostic models
-
-#### Liver Segmentation with U-Net | Data Science Intern
-- 🧠 Designed and optimized **U-Net** and **Half U-Net** architectures for precise liver segmentation
-- 📊 Achieved **97.6% IoU** and **9.4% Dice Coefficient**, setting new standards in medical imaging accuracy
-- ⚙️ Developed and tested **custom loss functions** to improve model performance
-- ☁️ Gained hands-on experience with **AWS**, **Docker**, and GPU-based cloud services (including **NVIDIA A100 GPUs**) to accelerate model training and deployment
+##### Liver Segmentation with U-Net | Data Science Intern
+-  Designed and optimized **U-Net** and **Half U-Net** architectures for precise liver segmentation
+-  Achieved **97.6% IoU** and **9.4% Dice Coefficient**, setting new standards in medical imaging accuracy
+-  Developed and tested **custom loss functions** to improve model performance
+- Gained hands-on experience with **AWS**, **Docker**, and GPU-based cloud services (including **NVIDIA A100 GPUs**) to accelerate model training and deployment
 
 ---
 
@@ -133,7 +144,7 @@ A retrieval-powered FAQ assistant built for grounded Jupyter-related answers. Th
 ---
 
 ### **Portfolio + Conversational AI Agent**
-`Streamlit` `LLM` `Conversational AI` `Portfolio`
+`Django` `LLM` `Conversational AI` `Portfolio`
 
 An interactive portfolio website with an integrated conversational AI agent that provides information about projects, skills, and experience through natural language queries.
 
