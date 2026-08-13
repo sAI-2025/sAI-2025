@@ -162,22 +162,17 @@ An interactive portfolio website with an integrated conversational AI agent that
 | **Quora Question Pair Similarity** | Word2Vec · TF-IDF · Logistic Regression · Random Forest | Semantic duplicate-question classification |
 
 ---
-
 ## 📊 GitHub Activity
-
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sAI-2025&show_icons=true&hide_border=true&theme=transparent&title_color=22D3EE&text_color=CBD5E1&icon_color=22D3EE" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=sAI-2025&hide_border=true&background=00000000&ring=22D3EE&fire=F59E0B&currStreakLabel=CBD5E1&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub contribution streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sAI-2025&show_icons=true&hide_border=true&theme=transparent&title_color=22D3EE&text_color=CBD5E1&icon_color=22D3EE&cache_seconds=86400" alt="GitHub statistics" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=sAI-2025&hide_border=true&background=00000000&ring=22D3EE&fire=F59E0B&currStreakLabel=CBD5E1&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub contribution streak" />
 </p>
-
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sAI-2025&layout=compact&hide_border=true&theme=transparent&title_color=22D3EE&text_color=CBD5E1" alt="Most used languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sAI-2025&layout=compact&hide_border=true&theme=transparent&title_color=22D3EE&text_color=CBD5E1&cache_seconds=86400" alt="Most used languages" />
 </p>
-
 <!--
 OPTIONAL: Contribution-snake animation.
 Set up Platane/snk in this repository first, then remove this comment.
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sAI-2025/sAI-2025/output/github-contribution-grid-snake-dark.svg" />
@@ -186,7 +181,7 @@ Set up Platane/snk in this repository first, then remove this comment.
   </picture>
 </p>
 -->
-
+---
 ---
 
 ## 📝 Medium Articles
